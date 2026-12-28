@@ -1,0 +1,8 @@
+{"Records": [
+{"eventTime": "2026-12-28T07:00:00Z", "eventName": "ConsoleLogin", "awsRegion": "eu-west-1", "sourceIPAddress": "203.0.113.5", "userIdentity": {"type": "IAMUser", "arn": "arn:aws:iam::111122223333:user/dev1"}, "responseElements": {"ConsoleLogin": "Success"}, "additionalEventData": {"MFAUsed": "No"}},
+{"eventTime": "2026-12-28T07:01:00Z", "eventName": "DescribeInstances", "awsRegion": "eu-west-1", "sourceIPAddress": "203.0.113.5", "userIdentity": {"type": "IAMUser", "arn": "arn:aws:iam::111122223333:user/dev1"}},
+{"eventTime": "2026-12-28T07:03:00Z", "eventName": "CreateAccessKey", "awsRegion": "eu-west-1", "sourceIPAddress": "203.0.113.5", "userIdentity": {"type": "IAMUser", "arn": "arn:aws:iam::111122223333:user/dev1"}},
+{"eventTime": "2026-12-28T07:04:00Z", "eventName": "AttachUserPolicy", "awsRegion": "eu-west-1", "sourceIPAddress": "203.0.113.5", "userIdentity": {"type": "IAMUser", "arn": "arn:aws:iam::111122223333:user/dev1"}, "requestParameters": {"policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"}},
+{"eventTime": "2026-12-28T07:06:00Z", "eventName": "AuthorizeSecurityGroupIngress", "awsRegion": "eu-west-1", "sourceIPAddress": "203.0.113.5", "userIdentity": {"type": "IAMUser", "arn": "arn:aws:iam::111122223333:user/dev1"}, "requestParameters": {"ipPermissions": {"items": [{"ipProtocol": "tcp", "fromPort": 22, "toPort": 22, "ipRanges": {"items": [{"cidrIp": "0.0.0.0/0"}]}}]}}},
+{"eventTime": "2026-12-28T07:08:00Z", "eventName": "StopLogging", "awsRegion": "eu-west-1", "sourceIPAddress": "203.0.113.5", "userIdentity": {"type": "IAMUser", "arn": "arn:aws:iam::111122223333:user/dev1"}}
+]}
